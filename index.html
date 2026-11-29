@@ -181,6 +181,18 @@ section{padding:var(--s900) 0}
 .term{margin-top:var(--s300);padding:var(--s200);border-radius:8px;background:var(--c0);border:1px solid var(--c3);font:500 12px/16px var(--mono);color:var(--mute);overflow-x:auto;white-space:nowrap}
 .term b{color:var(--lime);font-weight:500}
 
+/* about */
+.two{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:24px}
+.tl{list-style:none;margin:0;padding:0}
+.tl li{display:grid;grid-template-columns:120px minmax(0,1fr);gap:16px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tl time{font:600 13px/1.4 var(--mono);color:var(--red);white-space:nowrap}
+.tl h3{margin:0;font-size:18px}.tl p{margin:2px 0 0;color:var(--mute)}
+.facts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.facts .card span{display:block;font:12px/1 var(--mono);color:var(--mute);text-transform:uppercase;margin-bottom:8px}
+.facts .card strong{font-size:17px}
+.wide{grid-column:1/-1}
+
+
 /* skills */
 .skills{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:var(--s200)}
 .sk{background:var(--c2);border:1px solid var(--c4);border-radius:16px;padding:var(--s300)}
@@ -359,7 +371,27 @@ dialog p{color:var(--mute);margin:var(--s100) 0 var(--s300)}
   </div>
 </section>
 
-
+<section class="band" id="about" data-sec>
+  <div class="wrap">
+    <h2 class="cmd" data-b="t">./about_me</h2>
+    <p class="lede" data-b="t">I like building things, then finding out how they fail. Interests: hands-on labs, CTF-style thinking, teaching, and tools that save people time.</p>
+    <div class="two">
+      <ol class="tl">
+        <li data-b="b"><time>2024 – now</time><div><h3>BCS · Networking &amp; Cyber Security</h3><p>Forbes College</p></div></li>
+        <li data-b="b"><time>2023</time><div><h3>Science (Computer)</h3><p>Narayani Model Secondary School</p></div></li>
+        <li data-b="b"><time>2021</time><div><h3>SEE</h3><p>Small Heaven Model School</p></div></li>
+        <li data-b="b"><time>Leadership</time><div><h3>President, Cyber Crime &amp; Security Awareness Club</h3><p>Bharatpur, Chitwan — workshops and awareness</p></div></li>
+      </ol>
+      <div class="facts">
+        <div class="card" data-b="b"><span>Focus</span><strong>Cybersecurity &amp; networking</strong></div>
+        <div class="card" data-b="b"><span>Style</span><strong>Builder + learner</strong></div>
+        <div class="card" data-b="b"><span>Toolkit</span><strong>Linux, AI, labs</strong></div>
+        <div class="card" data-b="b"><span>Mission</span><strong>Make tech practical and secure</strong></div>
+        <div class="card wide" data-b="b"><span>Off the keyboard</span><strong>Content creation · astrophysics · reading &amp; reflection · film making</strong></div>
+      </div>
+    </div>
+  </div>
+</section>
 
 <section class="reveal" aria-label="Philosophy">
   <div class="wrap"><p class="heading-2" id="tagline">Security isn't something you install. It's a habit you practice, and I help people build it.</p></div>
